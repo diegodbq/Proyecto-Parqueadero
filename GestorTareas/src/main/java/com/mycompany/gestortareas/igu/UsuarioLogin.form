@@ -111,15 +111,10 @@
             <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
               <Font name="Segoe UI" size="24" style="0"/>
             </Property>
-            <Property name="text" type="java.lang.String" value="Gestor de Tareas"/>
+            <Property name="text" type="java.lang.String" value="Usuario Parking"/>
           </Properties>
         </Component>
         <Component class="javax.swing.JLabel" name="l_imagen">
-          <Properties>
-            <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
-              <Image iconType="2" name="C:\Users\HP\Desktop\userimagen.jpeg"/>
-            </Property>
-          </Properties>
         </Component>
         <Component class="javax.swing.JLabel" name="l_username">
           <Properties>

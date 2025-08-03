@@ -104,9 +104,7 @@ private void LoginUsuario(){
         setTitle("Login de Usuario");
 
         l_nombre.setFont(new java.awt.Font("Segoe UI", 0, 24)); // NOI18N
-        l_nombre.setText("Gestor de Tareas");
-
-        l_imagen.setIcon(new javax.swing.ImageIcon("C:\\Users\\HP\\Desktop\\userimagen.jpeg")); // NOI18N
+        l_nombre.setText("Usuario Parking");
 
         l_username.setFont(new java.awt.Font("Segoe UI", 0, 16)); // NOI18N
         l_username.setText("Usuario");
@@ -239,14 +237,7 @@ private void LoginUsuario(){
         pantalla.setLocationRelativeTo(null);
     }//GEN-LAST:event_b_registrarseActionPerformed
 
-    public static void main(String args[]) {
-        
-        java.awt.EventQueue.invokeLater(new Runnable() {
-            public void run() {
-                new UsuarioLogin().setVisible(true);
-            }
-        });
-    }
+   
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton b_iniciar;

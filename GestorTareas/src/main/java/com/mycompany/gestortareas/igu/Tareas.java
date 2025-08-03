@@ -173,9 +173,7 @@ public class Tareas extends javax.swing.JFrame {
           dispose();
     }//GEN-LAST:event_b_guardarActionPerformed
 
-    /**
-     * @param args the command line arguments
-     */
+    
    
 
     // Variables declaration - do not modify//GEN-BEGIN:variables

@@ -119,10 +119,12 @@ private void eliminarTareaDeMongoDB(int fila) {
 
 
      private void inicializarTabla() {
+         cargarTareasMongoDb();
         modelo = new DefaultTableModel(
                 new Object[][]{},
                 new String[]{"Titulo", "Descripcion"}
         ) {
+            
             @Override
             public boolean isCellEditable(int row, int column) {
                 return false;
